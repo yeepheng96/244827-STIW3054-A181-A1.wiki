@@ -18,7 +18,7 @@ B) In this assignment, I used 2 .jar files:
 
 i)  [Apache POI 3.9](https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml/3.9)
 
-ii) [jsoup 1.8.3](https://jsoup.org/download)
+ii) [jsoup 1.8.3](https://mvnrepository.com/artifact/org.jsoup/jsoup/1.8.3)
 
 C) References
 
